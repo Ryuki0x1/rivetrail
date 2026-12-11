@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square" alt="MIT license"></a>
-  <a href="skills/rivetrail/SKILL.md"><img src="https://img.shields.io/badge/format-Agent%20Skill-22d3ee?style=flat-square" alt="Agent Skill"></a>
-  <a href="#install"><img src="https://img.shields.io/badge/focus-self--hosting-38bdf8?style=flat-square" alt="Self-hosting focus"></a>
+  <a href="skills/rivetrail/SKILL.md"><img src="https://img.shields.io/badge/format-Agent%20Skill-b87649?style=flat-square" alt="Agent Skill"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/focus-self--hosting-8f634c?style=flat-square" alt="Self-hosting focus"></a>
 </p>
 
 <h1 align="center">Rivetrail</h1>
