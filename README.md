@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Rivetrail — from business friction to a stack you can own" width="100%" />
+  <img src="assets/rivetrail-hero.png" alt="Rivetrail: Ideas into systems you own" width="100%" />
 </p>
 
 <p align="center">
@@ -9,10 +9,10 @@
 </p>
 
 <h1 align="center">Rivetrail</h1>
-<h3 align="center">Your business has a bottleneck. Start there.</h3>
-<p align="center">Rivetrail is an open agent skill for turning messy, manual work into a clear plan for software and automation you can run yourself.</p>
+<h3 align="center">A clearer route from business problem to self-hosted solution.</h3>
+<p align="center">An open agent skill for finding opportunities, choosing a sensible stack, and planning systems your business can operate.</p>
 
-<p align="center"><a href="#start-with-a-problem"><strong>See it in action</strong></a> &nbsp; • &nbsp; <a href="#install">Install</a> &nbsp; • &nbsp; <a href="#what-you-get">What you get</a></p>
+<p align="center"><a href="#start-with-a-problem"><strong>See it in action</strong></a> &nbsp; • &nbsp; <a href="#install">Install</a> &nbsp; • &nbsp; <a href="#from-request-to-useful-next-step">What you get</a></p>
 
 ---
 
@@ -21,6 +21,10 @@
 > “We run a small hotel. Booking enquiries arrive on WhatsApp, staff copy them into a spreadsheet, and follow-ups get missed. What could we improve and host ourselves?”
 
 Rivetrail guides your agent through the business context, possible approaches, the human decisions that should stay in the loop, and the practical realities of running a solution. Depending on your request and available tools, the outcome can be an idea shortlist, a comparison, a deployment plan, or an implementation.
+
+<table>
+<tr><td width="33%"><strong>01 / FIND THE FRICTION</strong><br />Map the work, the people, and where time is lost.</td><td width="33%"><strong>02 / CHOOSE A PATH</strong><br />Weigh self-hosting, lighter alternatives, and real operating costs.</td><td width="33%"><strong>03 / MAKE IT OPERABLE</strong><br />Plan access, monitoring, backups, and the human handoff.</td></tr>
+</table>
 
 ```mermaid
 flowchart LR
@@ -31,7 +35,7 @@ flowchart LR
     E --> F[Operate and improve]
 ```
 
-## What you get
+## From request to useful next step
 
 | Starting point | Rivetrail helps you produce |
 | :--- | :--- |
@@ -39,6 +43,13 @@ flowchart LR
 | “Which tool fits us?” | A comparison covering license, hosting, costs, support, and maintenance. |
 | “We want to host it ourselves.” | An architecture and operating plan covering access, updates, backups, and recovery. |
 | “Let's build it.” | Implementation and test guidance suited to the tools and permissions available. |
+
+<details>
+<summary><strong>See an illustrative booking-workflow outcome</strong></summary>
+
+For the hotel scenario above, an agent might propose capturing incoming enquiries, recording booking details in a shared system, flagging missing information, and asking staff to confirm availability before a reply is sent. A practical plan would also identify the messaging provider, operating costs, failure handling, and backup needs. The actual recommendation depends on the hotel's tools and requirements.
+
+</details>
 
 ### More prompts to try
 
@@ -85,4 +96,4 @@ Rivetrail is an **instruction-based skill**. It helps a compatible AI agent reas
 
 [MIT](LICENSE) · Built for people who want to understand and own more of their stack.
 
-<p align="center"><a href="#rivetrail"><img src="assets/footer.svg" alt="Rivetrail — back to the top" width="100%" /></a></p>
+<p align="center"><a href="#rivetrail">Back to the top ↑</a></p>
