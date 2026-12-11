@@ -1,9 +1,9 @@
 ---
-name: self-hosted-business-blueprint
+name: rivetrail
 description: Help a business discover, evaluate, design, or implement a self-hosted software or automation solution. Use for business workflow ideation, open-source tool selection, self-hosted architecture, or deployment and operations planning.
 ---
 
-# Self-Hosted Business Blueprint
+# Rivetrail
 
 Turn a business need into a realistic solution the user can operate and control. The user may be an owner, an operator, or a service provider working for a client. Match technical depth and deliverables to the request.
 
